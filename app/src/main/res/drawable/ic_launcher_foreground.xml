@@ -1,0 +1,32 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Graduation Cap Top (Diamond) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 L88,38 L54,50 L20,38 Z" />
+
+    <!-- Graduation Cap Base -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,46 L34,57 C34,64 74,64 74,57 L74,46 C74,46 54,52 34,46 Z" />
+
+    <!-- Tassel/Ribbon -->
+    <path
+        android:strokeColor="#D9A014"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M54,38 L78,41 L78,56" />
+    <path
+        android:fillColor="#D9A014"
+        android:pathData="M75,55 h6 v6 h-6 z" />
+
+    <!-- Location Pin ("Nearby") -->
+    <path
+        android:fillColor="#D9A014"
+        android:pathData="M54,66 C49,66 45,70 45,75 C45,81 54,88 54,88 C54,88 63,81 63,75 C63,70 59,66 54,66 Z M54,78 C52.34,78 51,76.66 51,75 C51,73.34 52.34,72 54,72 C55.66,72 57,73.34 57,75 C57,76.66 55.66,78 54,78 Z" />
+
+</vector>

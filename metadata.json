@@ -1,0 +1,6 @@
+{
+  "name": "Nearby Study",
+  "description": "Nearby Study - A hyperlocal study center, library, and tutor matching app. Connects you dynamically to study options nearby with an interactive radar map, distances, and Gemini API Google Maps integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
